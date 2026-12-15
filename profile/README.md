@@ -1,58 +1,47 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/335291235?v=4" width="128" height="128" alt="Tono logo">
+<img src="https://raw.githubusercontent.com/tono-memo/.github/main/profile/assets/tono-avatar.png" width="128" height="128" alt="Tono 无花果标志">
 
 # Tono
 
-**专注创造，让工具回归本质。**  
-*Focus on creating. Let tools step back.*
+我把自己想用的东西做出来，也欢迎一起做产品。
 
-<p>
-<a href="https://tonomemo.com/"><img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Ftonomemo.com&label=website&style=flat-square"></a>
-<a href="https://apps.apple.com/app/id6794540351"><img alt="LiuBai on the App Store" src="https://img.shields.io/badge/App_Store-LiuBai-1d1d1f?logo=apple&logoColor=white&style=flat-square"></a>
-<a href="https://testflight.apple.com/join/RxvjfM4U"><img alt="Try LiuBai on TestFlight" src="https://img.shields.io/badge/TestFlight-Join-0d96f6?logo=testflight&logoColor=white&style=flat-square"></a>
-</p>
+I make things I want to use. If you have an idea we could build together, I’d love to hear it.
 
-[官网 / Website](https://tonomemo.com/) · [English](https://tonomemo.com/en/) · [组织仓库 / Repositories](https://github.com/orgs/tono-memo/repositories)
+[官网 / Website](https://tonomemo.com/) · [English](https://tonomemo.com/en/) · [联系 / Contact](mailto:contact@tonomemo.com)
 
 </div>
 
----
+## 一些作品 / A few things
 
-## 👋 Welcome to Tono
+### 留白 · LiuBai
 
-Tono builds thoughtful tools that stay out of your way.
+一个安静记下念头的地方。支持随笔、照片和录音，内容留在设备上，也可以通过私人 iCloud 同步。
 
-### ✨ 留白 · LiuBai
+A quiet, local-first notebook for notes, photos, and recordings, with optional private iCloud sync.
 
-在空白处，写下你的灵感。  
-Write your ideas in the blank space.
+[产品首页 / Product](https://liubai.tonomemo.com/) · [App Store](https://apps.apple.com/app/id6794540351) · [TestFlight](https://testflight.apple.com/join/RxvjfM4U)
 
-A quiet, local-first notes app for iPhone and iPad. Capture notes, photos, and recordings; keep them on your device or sync through your private iCloud. No ads or tracking.
+[支持 / Support](https://liubai.tonomemo.com/support/) · [隐私政策 / Privacy](https://liubai.tonomemo.com/privacy/) · [用户协议 / Terms](https://liubai.tonomemo.com/user-protocol/)
 
-[产品介绍 / Product](https://tonomemo.com/liubai/) · [App Store](https://apps.apple.com/app/id6794540351) · [TestFlight](https://testflight.apple.com/join/RxvjfM4U)  
-[支持与常见问题 / Support](https://tonomemo.com/liubai/support/) · [隐私政策 / Privacy](https://tonomemo.com/liubai/privacy/) · [用户协议 / Terms](https://tonomemo.com/liubai/user-protocol/)
+### 映迹 · YingJi
 
-## 🤝 Contributing · 参与 Tono
+从照片里找回拍摄地点，把带位置信息的照片串成一条可回看的路线。
 
-We welcome product feedback, bug reports, documentation improvements, and code contributions to [Tono Site](https://github.com/tono-memo/site). The site is MIT-licensed and accepts pull requests; start with the [Contribution Guide](https://github.com/tono-memo/.github/blob/main/CONTRIBUTING.md).
+Find the places in your photos and revisit them as a route on a map.
 
-LiuBai source is private; send product ideas and feedback to [contact@tonomemo.com](mailto:contact@tonomemo.com).
+[产品首页 / Product](https://yingji.tonomemo.com/) · [支持 / Support](https://yingji.tonomemo.com/support/) · [隐私政策 / Privacy](https://yingji.tonomemo.com/privacy/) · [用户协议 / Terms](https://yingji.tonomemo.com/user-protocol/)
 
-### Contributors
+## 参与 / Contributing
 
-People who have contributed to the public [Tono Site](https://github.com/tono-memo/site) repository.
+产品建议、问题反馈或合作想法，可以写信到 [contact@tonomemo.com](mailto:contact@tonomemo.com)。
 
-<p align="center">
-<a href="https://github.com/tono-memo/site/graphs/contributors"><img alt="Tono Site contributors" src="https://img.shields.io/github/contributors/tono-memo/site?label=contributors&logo=github&style=flat-square&color=555555"></a>
-</p>
+Ideas, feedback, and collaboration: [contact@tonomemo.com](mailto:contact@tonomemo.com).
 
-<p align="center">
-<a href="https://github.com/tono-memo/site/graphs/contributors"><img alt="Contributor avatars for tono-memo/site" src="https://contrib.rocks/image?repo=tono-memo/site&max=100&columns=12"></a>
-</p>
+官网代码在 [Tono Site](https://github.com/tono-memo/site)，欢迎按[贡献指南](https://github.com/tono-memo/.github/blob/main/CONTRIBUTING.md)提交改进。
 
-## 📮 Support & Contact
+See the [contribution guide](https://github.com/tono-memo/.github/blob/main/CONTRIBUTING.md) to contribute to the website. For security reports, see [SECURITY.md](https://github.com/tono-memo/.github/blob/main/SECURITY.md).
 
-- Product help: [LiuBai Support](https://tonomemo.com/liubai/support/)
-- General inquiries: [contact@tonomemo.com](mailto:contact@tonomemo.com)
-- Security reports: [SECURITY.md](https://github.com/tono-memo/.github/blob/main/SECURITY.md)
+### 官网贡献者 / Site contributors
+
+[![Tono Site contributors](https://contrib.rocks/image?repo=tono-memo/site&max=100&columns=12)](https://github.com/tono-memo/site/graphs/contributors)
